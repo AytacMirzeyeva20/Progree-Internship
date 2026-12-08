@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <h1> Product Pricing Calculator</h1>
+    <div class="calculator-container">
+    <form class="calculator-form">
+        <div class="form-group">
+        <label for="price">Product Cost</label>
+        <input type="number" id="price">
+        </div>
+        <div class="form-group">
+        <label for="profit">Desired Profit Margin (%)</label>
+        <input type="range" id="profit">
+        <span id="profitValue">20%</span>
+        </div>
+        <div class="form-group">
+ <label for="marketing">Marketing & Overhead Costs</label>
+        <input type="number" id="marketing" required>
+        </div>
+        <div class="form-group">
+        <label for="discount">Discount (%)</label>
+        <input type="range" id="discount" >
+        <span id="discountValue">10%</span>
+        </div>
+        <button type="submit" class="btn">Calculate Price</button>
+         <p id="errorMessage"></p>
+    </form>
+<div class="result">
+    <h2>Pricing Results</h2>
+    <p>Product Cost: <span id="resultPrice">0</span></p>
+    <p>Profit: <span id="resultProfit">0</span></p>
+    <p>Marketing Costs: <span id="resultMarketing">0</span></p>
+    <p>Discount: <span id="resultDiscount">0</span></p>
+
+    <h3>Final Selling Price: <span id="finalPrice">0</span></h3>
+</div>
+</div>
+    <script src="calculator.js"></script>
+</body>
+</html>
