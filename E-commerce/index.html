@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Decorly</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="#" class="logo">Decorly</a>
+
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Shop</a></li>
+            <li><a href="#">Collections</a></li>
+            <li><a href="#">About</a></li>
+        </ul>
+        <a href="./cart.html" class="cart-icon">
+    <i class="fa-solid fa-bag-shopping"></i>
+    <span id="cartCount">0</span>
+</a>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>
+                Turn Your Home
+                <span>into a</span>
+                Masterpiece
+            </h1>
+
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Corporis veniam reprehenderit provident facere, dolore
+                at dicta sit quidem dolor ratione.
+            </p>
+
+            <div class="hero-buttons">
+                <button class="btn-primary">Shop the Collection</button>
+                <button class="btn-secondary">Explore Styles</button>
+            </div>
+        </div>
+    </section>
+ <section class="products-section">
+    <h2 class="section-title">Decor accessories</h2>
+    <div class="products-filter">
+        <input type="search" placeholder="Search products..." id="searchInput">
+        <select id="categoryFilter">
+            <option value="">All Categories</option>
+            <option value="Furniture">Furniture</option>
+            <option value="Lighting">Lighting</option>
+            <option value="Decor">Decor</option>
+        </select>
+        <select id="priceSort">
+    <option value="">Sort by Price</option>
+    <option value="low-high">Low to High</option>
+    <option value="high-low">High to Low</option>
+</select>
+    </div>
+
+    <div class="products-container" id="productsContainer"></div>
+   
+</section>
+    <script src="./script.js"></script>
+</body>
+</html>

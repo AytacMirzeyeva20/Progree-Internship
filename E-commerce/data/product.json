@@ -1,0 +1,67 @@
+[
+    {
+        "id": 1,
+        "name": "Modern Sofa",
+        "category": "Furniture",
+        "price": 850,
+        "image": "https://cdn.prod.website-files.com/69fde291cdeeffc95f3e7f8b/6a19a6f406af27d870b42a22_35-home-decor-spending-by-age-group-statistics-that-shape-ho-body-1440x1080.jpg"
+    },
+    {
+        "id": 2,
+        "name": "Luxury Table Lamp",
+        "category": "Lighting",
+        "price": 120,
+        "image": "https://taholiving.com/cdn/shop/files/IMG_1635_adaec49e-d279-4431-9704-fa9afd6c5ad3.jpg?v=1770361249&width=1024"
+    },
+    {
+        "id": 3,
+        "name": "Decorative Vase",
+        "category": "Decor",
+        "price": 65,
+        "image": "https://www.mcgeeandco.com/cdn/shop/files/DecorativeObjects.jpg?v=1768235893&width=1000"
+    },
+    
+    {
+        "id": 4,
+        "name": "Modern Frame",
+        "category": "Furniture",
+        "price": 150,
+        "image": "https://gumps.com/cdn/shop/collections/Screen_Shot_2021-10-21_at_2.51.50_PM.png?v=1648827908"
+    },
+    {
+        "id": 5,
+        "name": "Luxury Table ",
+        "category": "Lighting",
+        "price": 320,
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTtaGT_4UUyfx-pS7tqghzKNJ5uu8uEf3As0Z7JMHYB92z8CGktL9fiuRE&s=10"
+    },
+    {
+        "id": 6,
+        "name": "Decorative Vase",
+        "category": "Decor",
+        "price": 75,
+        "image": "https://ikiru.in/cdn/shop/files/OmRNdENV_pXe3G5VdUFJ3Gj-YF-FuyIa08EE_53FhrU_1.png?v=1783344865&width=849"
+    },
+    
+    {
+        "id": 7,
+        "name": "Object",
+        "category": "Furniture",
+        "price": 50,
+        "image": "https://m.media-amazon.com/images/I/61RITzZ-3-L._AC_UL450_SY450_QL70_.jpg"
+    },
+    {
+        "id": 8,
+        "name": "Mirror",
+        "category": "Lighting",
+        "price": 120,
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOW3zq_khj9FAqIyl42svmcEQvPbN9HP7eL4I5Vva68A&s"
+    },
+    {
+        "id": 9,
+        "name": "Decor",
+        "category": "Decor",
+        "price": 65,
+        "image": "https://cb.scene7.com/is/image/Crate/cb_mPLP_20260903_HolidayDecorVisualNav_DecorativeObjects?bfc=on&wid=218&hei=218&qlt=80&op_sharpen=1"
+    }
+]
